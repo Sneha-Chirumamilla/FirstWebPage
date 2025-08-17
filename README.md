@@ -20,7 +20,3 @@ This project includes a hero section, offers, menu display, about page, booking 
 - **Frontend:** HTML5, CSS3  
 - **Fonts:** Dancing Script, Nunito, Great Vibes, Open Sans (Google Fonts)  
 - **Icons:** Emojis + Font Awesome (for footer & social media)  
-
----
-
-## 📂 Project Structure
