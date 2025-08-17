@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">Feane</div>
+    <nav>
+      <ul>
+        <li><a href="#" class="active">HOME</a></li>
+        <li><a href="#">MENU</a></li>
+        <li><a href="#">ABOUT</a></li>
+        <li><a href="#">BOOK TABLE</a></li>
+      </ul>
+    </nav>
+    <div class="icons">
+      <i class="user-icon">👤</i>
+      <i class="cart-icon">🛒</i>
+      <i class="search-icon">🔍</i>
+      <button class="btn-online">Order Online</button>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Fast Food Restaurant</h1>
+      <p>Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborom quam quisquam esse error unde. Tempora ex doloremque, labore, sunt repellat dolore, iste magni quos nihil ducimus libero ipsam.</p>
+      <button class="btn-order">Order Now</button>
+      <div class="dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="images\scaled_1000490859.jpg" alt="Burger and Fries">
+    </div>
+</div>
+
+<div class="offers-wrapper">
+    <div class="offer-card">
+        <div class="offer-img">
+            <img src="images/scaled_1000490866.jpg" alt="Burger">
+        </div>
+        <div class="offer-content">
+            <h3>Tasty Thursdays</h3>
+            <p class="discount">20% <sub>Off</sub></p>
+            <button class="btn-offer-order">Order Now 🛒</button>
+        </div>
+    </div>
+
+    <div class="offer-card">
+        <div class="offer-img">
+            <img src="images\scaled_1000490868.jpg" alt="Pizza">
+        </div>
+        <div class="offer-content">
+            <h3>Pizza Days</h3>
+            <p class="discount">15% <sub>Off</sub></p>
+            <button class="btn-offer-order">Order Now 🛒</button>
+        </div>
+    </div>
+</div>
+
+<section class="menu-section">
+  <h2>Our Menu</h2>
+  <div class="menu-buttons">
+    <button class="active">All</button>
+    <button>Burger</button>
+    <button>Pizza</button>
+    <button>Pasta</button>
+    <button>Fries</button>
+  </div>
+</section>
+<!-- Menu Items -->
+<div class="menu-items">
+  <div class="menu-card">
+    <div class="menu-img">
+      <img src="images\scaled_1000490870.jpg" alt="Pizza">
+    </div>
+    <div class="menu-info">
+      <h3>Delicious Pizza</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="menu-footer">
+        <span class="price">$20</span>
+        <button class="cart-btn">🛒</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card">
+    <div class="menu-img">
+      <img src="images\scaled_1000490872.jpg" alt="Burger">
+    </div>
+    <div class="menu-info">
+      <h3>Delicious Burger</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="menu-footer">
+        <span class="price">$15</span>
+        <button class="cart-btn">🛒</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="menu-card">
+    <div class="menu-img">
+      <img src="images\scaled_1000490874.jpg" alt="Pizza">
+    </div>
+    <div class="menu-info">
+      <h3>Delicious Pizza</h3>
+      <p>Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+      <div class="menu-footer">
+        <span class="price">$17</span>
+        <button class="cart-btn">🛒</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- About Section -->
+<section class="about-section">
+  <div class="about-image">
+    <img src="images\scaled_1000490888.jpg" alt="Burger Illustration">
+  </div>
+  <div class="about-content">
+    <h2>We Are Feane</h2>
+    <p>
+      There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, 
+      by injected humour, or randomised words which don't look even slightly believable. 
+      If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text.
+    </p>
+    <button class="btn-read">Read More</button>
+  </div>
+</section>
+
+<!-- Book a Table Section -->
+<section class="book-table">
+  <div class="booking-form">
+    <h2>Book A Table</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <input type="email" placeholder="Your Email" required>
+
+      <select required>
+        <option value="">How many persons?</option>
+        <option value="1">1 Person</option>
+        <option value="2">2 Persons</option>
+        <option value="3">3 Persons</option>
+        <option value="4">4 Persons</option>
+        <option value="5">5 Persons</option>
+      </select>
+
+      <input type="date" required>
+
+      <button type="submit" class="btn-book">Book Now</button>
+    </form>
+  </div>
+
+  <div class="booking-map">
+    <!-- Google Maps Embed -->
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60886.11031275549!2d78.36354571965276!3d17.489274069957762!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91ec0162f43d%3A0x3288c6fe4358cf48!2sKukatpally%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1754971881335!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Contact Us -->
+    <div class="footer-col">
+      <h3>Contact Us</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Location</p>
+      <p><i class="fas fa-phone-alt"></i> Call +01 1234567890</p>
+      <p><i class="fas fa-envelope"></i> demo@gmail.com</p>
+    </div>
+
+    <!-- Brand Info -->
+    <div class="footer-col">
+      <h2 class="brand-name">Feane</h2>
+      <p>
+        Necessary, making this the first true generator on the Internet.
+        It uses a dictionary of over 200 Latin words, combined with
+      </p>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+
+    <!-- Opening Hours -->
+    <div class="footer-col">
+      <h3>Opening Hours</h3>
+      <p>Everyday</p>
+      <p>10.00 Am - 10.00 Pm</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 All Rights Reserved By Free Html Templates</p>
+    <p>© Distributed By ThemeWagon</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
